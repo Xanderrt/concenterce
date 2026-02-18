@@ -8,62 +8,62 @@ class Modal {
 
 //Objetos
 const modal1 = new Modal(
-  "/img/card1.png",
+  "img/card1.png",
   "¡Excelente! descubriste la tarjeta 1"
 );
 
 const modal2 = new Modal(
-  "/img/card2.png",
+  "img/card2.png",
   "¡Excelente! descubriste la tarjeta 2"
 );
 
 const modal3 = new Modal(
-  "/img/card3.png",
+  "img/card3.png",
   "¡Excelente! descubriste la tarjeta 3"
 );
 
 const modal4 = new Modal(
-  "/img/card4.png",
+  "img/card4.png",
   "¡Excelente! descubriste la tarjeta 4"
 );
 
 const modal5 = new Modal(
-  "/img/card5.png",
+  "img/card5.png",
   "¡Excelente! descubriste la tarjeta 5"
 );
 
 const modal6 = new Modal(
-  "/img/card6.png",
+  "img/card6.png",
   "¡Excelente! descubriste la tarjeta 6"
 );
 
 const modal7 = new Modal(
-  "/img/card7.png",
+  "img/card7.png",
   "¡Excelente! descubriste la tarjeta 7"
 );
 
 const modal8 = new Modal(
-  "/img/card8.png",
+  "img/card8.png",
   "¡Excelente! descubriste la tarjeta 8"
 );
 
 const modal9 = new Modal(
-  "/img/card9.png",
+  "img/card9.png",
   "¡Excelente! descubriste la tarjeta 9"
 );
 
 const modal10 = new Modal(
-  "/img/card10.png",
+  "img/card10.png",
   "¡Excelente! descubriste la tarjeta 10"
 );
 
 const modal11 = new Modal(
-  "/img/card11.png",
+  "img/card11.png",
   "¡Excelente! descubriste la tarjeta 11"
 );
 
 const modal12 = new Modal(
-  "/img/card12.png",
+  "img/card12.png",
   "¡Excelente! descubriste la tarjeta 12"
 );
 

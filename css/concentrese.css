@@ -293,7 +293,7 @@ header {
   padding: 5px 15px;
   border: 2px solid white;
   background-color: var(--secundario);
-  color: var(--primariow);
+  color: var(--primario);
   border-radius: 30px;
   box-shadow: 0.3rem 0.5rem 0.3rem -0.1rem var(--transparencia);
   font-weight: 700;

@@ -1,0 +1,450 @@
+body {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+}
+
+/*     HEADER    */
+
+header {
+  height: 100px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--secundario);
+}
+
+.logos {
+  width: 80%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.logo-bolivar {
+  background-color: white;
+  padding: 30px 30px 20px 30px;
+  border-radius: 0 0 20px 20px;
+}
+
+.logo-bolivar img {
+  width: 150px;
+  height: auto;
+}
+
+.logo-100 img {
+  width: 125px;
+  height: auto;
+  padding-top: 20px;
+}
+
+/*    INDEX    */
+
+.logo-container {
+  position: relative;
+  width: 60vw;
+  height: 50vh;
+  max-width: 700px;
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  transition: all 0.7s ease-out;
+  transform: translateY(-500px);
+  opacity: 0;
+  z-index: -1;
+}
+
+.logo-container img {
+  position: absolute;
+  width: 100%;
+  height: auto;
+}
+
+.delay-index {
+  transform: translateY(0px);
+  opacity: 1;
+}
+
+/*    MODALES    */
+
+.contenedor-modal {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  visibility: hidden;
+}
+
+.modal-bg {
+  background-color: var(--terciario);
+}
+
+.modal-instrucciones {
+  position: absolute;
+  width: 650px;
+  height: auto;
+  padding: 15px 20px;
+  background-color: white;
+  border: 6px solid var(--terciario);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  box-shadow: 0.3rem 0.5rem 0.3rem -0.1rem var(--transparencia);
+  transition: all 0.5s ease;
+  transform: scale(0);
+}
+
+.titulo-instrucciones {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 650px;
+  margin-bottom: 10px;
+}
+
+.titulo-instrucciones h1 {
+  margin-left: 200px;
+  color: var(--terciario);
+  font-style: italic;
+}
+
+.titulo-instrucciones button {
+  margin-right: 30px;
+  padding: 15px 19px;
+}
+
+.close-instrucciones {
+  text-align: center;
+  padding: 5px 10px 5px 10px;
+  border: none;
+  background-color: var(--terciario);
+  color: white;
+  border-radius: 30px;
+  transform: scale(1);
+  transition: all 0.2s;
+}
+
+.close-instrucciones:hover {
+  cursor: pointer;
+  transform: scale(1.07);
+  background-color: var(--secundario);
+  color: var(--terciario);
+}
+
+.instruccion {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 5px 0;
+}
+
+.border-top {
+  border-top: 2px solid var(--terciario);
+  padding-top: 15px;
+}
+
+.texto-instruccion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px;
+}
+
+.numero-instruccion {
+  padding: 15px 25px;
+  margin-right: 10px;
+  background-color: var(--primario);
+  border-radius: 50%;
+  text-align: center;
+  color: var(--terciario);
+}
+
+.parrafo-instruccion {
+  padding: 15px;
+}
+
+.parrafo-instruccion p {
+  font-size: 15px;
+}
+
+.contenedor-end {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--transparencia);
+  visibility: hidden;
+}
+
+.visible {
+  visibility: visible;
+}
+
+.modal {
+  position: absolute;
+  width: 400px;
+  height: auto;
+  padding: 15px 20px;
+  background-color: var(--primario);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  box-shadow: 0.3rem 0.5rem 0.3rem -0.1rem var(--transparencia);
+  transition: all 0.5s ease;
+  transform: scale(0);
+}
+
+.modal.aparece,
+.modal-instrucciones.aparece {
+  transform: scale(1);
+}
+
+.titulopregunta {
+  display: flex;
+  justify-content: space-between;
+  width: 360px;
+  background-color: var(--primario);
+  color: var(--terciario);
+  padding: 1.5rem 1.5rem 0 1.5rem;
+  border-radius: 1rem 1rem 0 0;
+}
+
+.question-img {
+  margin-bottom: 1rem;
+}
+
+.titulo-end {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 360px;
+  background-color: var(--primario);
+  color: var(--terciario);
+  padding: 15px;
+  border-radius: 10px 10px 0 0;
+}
+
+.titulopregunta h2 {
+  padding-left: 115px;
+}
+
+.close {
+  text-align: center;
+  width: 3rem;
+  height: 3rem;
+  border: none;
+  background-color: var(--secundario);
+  color: white;
+  border-radius: 30px;
+  transform: scale(1);
+  transition: all 0.2s;
+}
+
+.close:hover {
+  cursor: pointer;
+  transform: scale(1.07);
+  background-color: var(--terciario);
+  color: var(--white);
+}
+
+.imagen-modal {
+  background-color: var(--primario);
+  padding: 0 120px;
+}
+
+.imagen-modal img {
+  width: 120px;
+  border-radius: 5px;
+  box-shadow: 0.3rem 0.5rem 0.3rem -0.1rem var(--transparencia);
+}
+
+.pregunta {
+  padding: 20px 30px;
+  background-color: var(--primario);
+  border-radius: 0 0 10px 10px;
+  text-align: center;
+  color: var(--terciario);
+}
+
+.botones-end {
+  width: 360px;
+  display: flex;
+  justify-content: space-around;
+  padding: 15px 30px 0 30px;
+}
+
+.boton-end input {
+  padding: 5px 15px;
+  border: 2px solid white;
+  background-color: var(--secundario);
+  color: var(--primariow);
+  border-radius: 30px;
+  box-shadow: 0.3rem 0.5rem 0.3rem -0.1rem var(--transparencia);
+  font-weight: 700;
+  font-style: italic;
+  transition: all 0.3s;
+  transform: scale(1);
+}
+
+.boton-end input:hover {
+  cursor: pointer;
+  background-color: var(--secundario);
+  color: var(--primario);
+  transform: scale(1.1);
+}
+
+/*     JUEGO     */
+
+.contenedor-tablero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 90vw;
+  height: 80vh;
+  padding: 40px;
+  margin: 30px;
+}
+
+.tablero {
+  min-width: 950px;
+  width: 951px;
+  height: 98%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  background: linear-gradient(
+    110deg,
+    var(--primario),
+    var(--secundario--primario)
+  );
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0.3rem 0.5rem 0.3rem -0.1rem var(--transparencia);
+  perspective: 1000px;
+}
+
+.mesa {
+  width: calc(16.666% - 10px);
+  height: calc(25% - 10px);
+  margin: 5px;
+  position: relative;
+  transform: scale(1);
+  transform-style: preserve-3d;
+  transition: transform 0.3s;
+}
+
+.mesa:active {
+  transform: scale(0.97);
+  transition: transform 0.2s;
+}
+
+.mesa.flip {
+  transform: rotateY(180deg);
+}
+
+.front,
+.back {
+  width: 100%;
+  height: 100%;
+  padding: 1px;
+  position: absolute;
+  border-radius: 10px;
+  backface-visibility: hidden;
+}
+
+.front {
+  transform: rotateY(180deg);
+}
+
+/*     FOOTER      */
+
+.menu {
+  height: 100px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--terciario);
+  color: var(--primario);
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.status {
+  height: 100px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: var(--terciario);
+  color: var(--primario);
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.boton input {
+  padding: 10px 30px;
+  font-size: 18px;
+  font-style: italic;
+  border: 3px solid white;
+  background-color: var(--primario);
+  color: var(--terciario);
+  font-weight: 700;
+  border-radius: 25px;
+  box-shadow: 0.3rem 0.5rem 0.3rem -0.1rem var(--transparencia);
+  transition: all 0.2s;
+  transform: scale(1);
+  margin: 0 30px;
+}
+
+.volver input {
+  padding: 10px 30px;
+  font-size: 18px;
+  font-style: italic;
+  border: 3px solid white;
+  background-color: var(--primario);
+  color: var(--terciario);
+  font-weight: 700;
+  border-radius: 25px;
+  box-shadow: 0.3rem 0.5rem 0.3rem -0.1rem var(--transparencia);
+  transition: all 0.2s;
+  transform: scale(1);
+}
+
+.boton input:hover,
+.volver input:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+  background-color: var(--secundario--primario);
+  color: white;
+}
+
+/*     QUERIES     */
+
+@media screen and (max-width: 1000px) {
+  .tablero {
+    min-width: 430px;
+    width: 430px;
+  }
+  .mesa {
+    width: calc(25% - 10px);
+    height: calc(16.666% - 10px);
+  }
+}

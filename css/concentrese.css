@@ -318,12 +318,11 @@ header {
   width: 90vw;
   height: 80vh;
   padding: 40px;
-  margin: 30px;
 }
 
 .tablero {
-  min-width: 950px;
-  width: 951px;
+  min-width: 700px;
+  width: 701px;
   height: 98%;
   display: flex;
   justify-content: center;

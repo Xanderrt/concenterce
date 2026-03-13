@@ -13,10 +13,13 @@ body {
 header {
   height: 100px;
   width: 100%;
+
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: var(--secundario);
+
+  background-color: rgba(0, 0, 0, 0);
+  border-bottom: 1px solid var(--secundario);
 }
 
 .logos {
@@ -321,9 +324,10 @@ header {
 }
 
 .tablero {
-  min-width: 700px;
-  width: 701px;
-  height: 98%;
+  min-width: 1000px;
+  width: 1000px;
+  height: 650px;
+  min-height: 650px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -387,52 +391,16 @@ header {
 }
 
 .status {
-  height: 100px;
+  height: 80px;
   width: 100%;
+
   display: flex;
   justify-content: space-around;
   align-items: center;
-  background-color: var(--terciario);
+  
+  background-color: rgba(0, 0, 0, 0);
   color: var(--primario);
-  font-weight: 700;
-  font-size: 18px;
-}
-
-.boton input {
-  padding: 10px 30px;
-  font-size: 18px;
-  font-style: italic;
-  border: 3px solid white;
-  background-color: var(--primario);
-  color: var(--terciario);
-  font-weight: 700;
-  border-radius: 25px;
-  box-shadow: 0.3rem 0.5rem 0.3rem -0.1rem var(--transparencia);
-  transition: all 0.2s;
-  transform: scale(1);
-  margin: 0 30px;
-}
-
-.volver input {
-  padding: 10px 30px;
-  font-size: 18px;
-  font-style: italic;
-  border: 3px solid white;
-  background-color: var(--primario);
-  color: var(--terciario);
-  font-weight: 700;
-  border-radius: 25px;
-  box-shadow: 0.3rem 0.5rem 0.3rem -0.1rem var(--transparencia);
-  transition: all 0.2s;
-  transform: scale(1);
-}
-
-.boton input:hover,
-.volver input:hover {
-  transform: scale(1.05);
-  cursor: pointer;
-  background-color: var(--secundario--primario);
-  color: white;
+  border-top: 1px solid var(--secundario) ;
 }
 
 /*     QUERIES     */
